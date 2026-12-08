@@ -1,2 +1,3 @@
-# .github
-Public organization profile and community health defaults for NvcLab.
+# NvcLab `.github`
+
+Organization-level GitHub profile ([profile/README.md](profile/README.md)) and default community health files for **NvcLab**.
